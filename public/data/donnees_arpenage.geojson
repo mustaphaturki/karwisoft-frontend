@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "cl",
+        "nom": "Limite Nord"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.5673, 45.5017],
+          [-73.5675, 45.5020],
+          [-73.5677, 45.5023]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "cl",
+        "nom": "Limite Est"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.5677, 45.5023],
+          [-73.5680, 45.5021],
+          [-73.5682, 45.5018]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "cp",
+        "id_point": "P001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.5673, 45.5017]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "cp",
+        "id_point": "P002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-73.5682, 45.5018]
+      }
+    }
+  ]
+}
